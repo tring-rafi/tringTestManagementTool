@@ -1,0 +1,22 @@
+{
+  "id": "cb9d8befae",
+  "created_at": "2026-05-11T20:53:35.528225",
+  "updated_at": "2026-05-11T20:53:35.528228",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-003",
+  "title": "Verify successful school logo upload with valid JPG format under 5MB",
+  "section": "School",
+  "sub_feature": "Form Validation",
+  "priority": "Critical",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "This test verifies that a valid JPG image file under 5MB can be successfully uploaded as school logo.",
+  "preconditions": "User is logged in as School Admin. User is on the Institution Details step. A valid JPG file under 5MB is available for upload.",
+  "test_steps": "1. Navigate to the School Admin Onboarding page\n2. Click on the School Logo upload field\n3. Select a valid JPG file that is less than 5MB\n4. Confirm the file selection\n5. Verify the logo preview is displayed",
+  "expected_result": "The JPG file is uploaded successfully and a preview of the logo is displayed. No error messages are shown.",
+  "notes": "Test with PNG, JPEG, and SVG formats as well",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

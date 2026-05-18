@@ -1,0 +1,21 @@
+{
+  "id": "276c0ec80f",
+  "created_at": "2026-05-13T17:18:00.257200",
+  "updated_at": "2026-05-13T17:18:00.257206",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-020",
+  "title": "Verify no action buttons or links are present on approval pending screen",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Interactive Elements",
+  "priority": "Medium",
+  "category": "Sanity",
+  "test_type": "Negative",
+  "description": "Verifies that the approval pending screen is informational only with no action buttons or clickable links for the student to interact with.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe the approval pending screen content\n3. Verify there are no buttons like 'Resubmit', 'Edit Details', or 'Cancel'\n4. Verify there are no clickable links within the message content",
+  "expected_result": "Approval pending screen contains only informational text and icon with no action buttons or interactive links for the student.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

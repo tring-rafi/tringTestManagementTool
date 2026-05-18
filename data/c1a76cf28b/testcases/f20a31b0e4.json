@@ -1,0 +1,21 @@
+{
+  "id": "f20a31b0e4",
+  "created_at": "2026-05-11T20:53:10.658273",
+  "updated_at": "2026-05-11T20:53:10.658274",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-003",
+  "title": "Verify Approval Pending screen displays all required informational messages",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "Critical",
+  "category": "Sanity",
+  "test_type": "Positive",
+  "description": "Verifies that all three informational messages are displayed correctly on the Approval Pending screen.",
+  "preconditions": "School Admin user has completed onboarding and is on the Approval Pending screen.",
+  "test_steps": "1. Navigate to Approval Pending screen after onboarding\n2. Verify first informational message is displayed\n3. Verify second informational message is displayed\n4. Verify third informational message is displayed",
+  "expected_result": "The following messages are displayed: 'Your school details have been submitted.', 'The Katon team will review and verify your information.', and 'This usually takes 24\u201348 hours.'",
+  "folder_id": "70edb744",
+  "also_in_master": false,
+  "sprint": "Super Admin onboarding"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "c1a76cf28b",
+  "name": "KATON MEET",
+  "description": "KATON MEET- Test cases",
+  "color": "#3B82F6",
+  "username": "kmeet",
+  "password": "8622f0f69c91819119a8acf60a248d7b36fdb7ccf857ba8f85cf7f2767ff8265",
+  "created_at": "2026-04-21T15:45:01.071903",
+  "owner_id": "164f0708c3ba",
+  "allowed_users": [
+    "164f0708c3ba",
+    "ade12301d536"
+  ]
+}

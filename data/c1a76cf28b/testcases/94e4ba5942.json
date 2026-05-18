@@ -1,0 +1,21 @@
+{
+  "id": "94e4ba5942",
+  "created_at": "2026-05-13T17:18:00.257691",
+  "updated_at": "2026-05-13T17:18:00.257696",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-026",
+  "title": "Verify Calendar menu item is visible but locked in approval pending state",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Calendar Access",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "Verifies that the Calendar menu option is visible but locked or shows approval pending state when clicked.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Locate Calendar in the sidebar menu\n3. Verify Calendar is visible\n4. Click on Calendar\n5. Verify the feature is locked or continues to show approval pending state",
+  "expected_result": "Calendar menu item is visible but clicking it either shows locked state, remains disabled, or displays the approval pending screen.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

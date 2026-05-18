@@ -1,0 +1,21 @@
+{
+  "id": "b4159ac85c",
+  "created_at": "2026-05-13T17:18:00.256950",
+  "updated_at": "2026-05-13T17:18:00.256953",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-016",
+  "title": "Verify timeline text displays exactly as 'This usually takes 24-48 hours.'",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Timeline Content",
+  "priority": "High",
+  "category": "Sanity",
+  "test_type": "Positive",
+  "description": "Verifies that the timeline text displays the exact wording with correct format and punctuation.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe the timeline text in the content area\n3. Verify the exact text is 'This usually takes 24-48 hours.' with hyphen between numbers and period at end",
+  "expected_result": "Timeline displays exactly 'This usually takes 24-48 hours.' with correct capitalization, spelling, hyphen format, and ending period.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

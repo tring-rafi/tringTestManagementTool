@@ -1,0 +1,21 @@
+{
+  "id": "c9376ec1be",
+  "created_at": "2026-05-11T20:53:10.659723",
+  "updated_at": "2026-05-11T20:53:10.659724",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-018",
+  "title": "Verify Approval Pending screen accessibility compliance for screen readers",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "Low",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the Approval Pending screen is accessible to users using screen readers with proper ARIA labels and semantic HTML.",
+  "preconditions": "School Admin user is on the Approval Pending screen; screen reader software is available for testing.",
+  "test_steps": "1. Navigate to Approval Pending screen with screen reader enabled\n2. Verify title is announced correctly\n3. Verify all informational messages are read in correct order\n4. Check that proper heading hierarchy and ARIA labels are present",
+  "expected_result": "Approval Pending screen is fully accessible with screen readers, with all text content properly announced and logical navigation order.",
+  "folder_id": "70edb744",
+  "also_in_master": false,
+  "sprint": "Super Admin onboarding"
+}

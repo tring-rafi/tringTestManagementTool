@@ -1,0 +1,21 @@
+{
+  "id": "fc0e2e320f",
+  "created_at": "2026-05-11T20:53:35.528101",
+  "updated_at": "2026-05-11T20:53:35.528108",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-002",
+  "title": "Verify Communication Details step displays all required UI fields and elements",
+  "section": "School",
+  "sub_feature": "UI Availability",
+  "priority": "Critical",
+  "category": "Smoke",
+  "test_type": "Positive",
+  "description": "This test verifies that all required fields and UI elements are displayed on the Communication Details step of the onboarding form.",
+  "preconditions": "User is logged in as School Admin. User has completed Step 1 Institution Details.",
+  "test_steps": "1. Complete Step 1 Institution Details with valid data\n2. Click Next button to proceed to Step 2\n3. Verify Step 2 (Communication Details) is displayed\n4. Check for School Email field\n5. Check for Phone Number field with +233 country code\n6. Check for Alternate Phone Number field with +233 country code\n7. Check for School Website field\n8. Check for LinkedIn Profile field\n9. Verify Submit button is present",
+  "expected_result": "All Communication Details fields are displayed correctly. Phone number fields show +233 country code and country code section is disabled. Submit button is visible.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

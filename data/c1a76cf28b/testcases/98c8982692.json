@@ -1,0 +1,21 @@
+{
+  "id": "98c8982692",
+  "created_at": "2026-05-11T20:53:35.533399",
+  "updated_at": "2026-05-11T20:53:35.533404",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-010",
+  "title": "Verify Next button is enabled when at least one field is filled in Step 1",
+  "section": "School",
+  "sub_feature": "Form Validation",
+  "priority": "Critical",
+  "category": "Sanity",
+  "test_type": "Positive",
+  "description": "This test verifies that the Next button becomes enabled when at least one field is filled in the Institution Details step.",
+  "preconditions": "User is logged in as School Admin. User is on the Institution Details step. All fields are empty.",
+  "test_steps": "1. Navigate to the School Admin Onboarding page\n2. Verify Next button is initially disabled\n3. Enter a value in the School Name field\n4. Observe the Next button state",
+  "expected_result": "Next button becomes enabled after entering a value in at least one field.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e8f285c2ff",
+  "created_at": "2026-05-13T17:18:00.257936",
+  "updated_at": "2026-05-13T17:18:00.257941",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-029",
+  "title": "Verify approval pending screen content is readable with appropriate font sizes",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Typography and Readability",
+  "priority": "Medium",
+  "category": "Sanity",
+  "test_type": "Positive",
+  "description": "Verifies that all text elements on the approval pending screen have appropriate font sizes and are easily readable.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe all text elements on the screen\n3. Verify header has larger font size than subtitle\n4. Verify 'Approval Pending' heading is prominent\n5. Verify message, additional text, and timeline are readable",
+  "expected_result": "All text elements have appropriate font sizes with clear visual hierarchy: header is largest, heading is prominent, and body text is easily readable.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

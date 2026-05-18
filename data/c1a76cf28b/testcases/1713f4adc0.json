@@ -1,0 +1,21 @@
+{
+  "id": "1713f4adc0",
+  "created_at": "2026-05-11T20:53:35.533543",
+  "updated_at": "2026-05-11T20:53:35.533545",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-012",
+  "title": "Verify successful form submission displays success message and redirects to Admin Dashboard",
+  "section": "School",
+  "sub_feature": "Successful Flow",
+  "priority": "Critical",
+  "category": "Smoke",
+  "test_type": "Positive",
+  "description": "This test verifies that successful form submission displays the success message and redirects user to Admin Dashboard with approval pending message.",
+  "preconditions": "User is logged in as School Admin. User is on the onboarding page. Backend API is available.",
+  "test_steps": "1. Complete Step 1 with all valid Institution Details\n2. Click Next to proceed to Step 2\n3. Complete Step 2 with all valid Communication Details\n4. Click Submit button\n5. Observe the success message\n6. Verify redirection to Admin Dashboard\n7. Check for approval pending message on Dashboard",
+  "expected_result": "Success message 'Submitted for approval successfully.' is displayed. User is redirected to Admin Dashboard. Approval pending message is displayed on the Admin Dashboard.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

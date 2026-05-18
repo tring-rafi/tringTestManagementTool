@@ -1,0 +1,21 @@
+{
+  "id": "8595e68cc6",
+  "created_at": "2026-05-11T20:52:22.449928",
+  "updated_at": "2026-05-11T20:52:22.449931",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-009",
+  "title": "Verify Approval Pending screen is accessible after browser refresh",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the Approval Pending screen persists and displays correctly after browser refresh.",
+  "preconditions": "School Admin user is on the Approval Pending screen after completing onboarding.",
+  "test_steps": "1. Navigate to Approval Pending screen\n2. Refresh the browser page (F5 or Ctrl+R)\n3. Verify the screen loads correctly with all elements",
+  "expected_result": "Approval Pending screen reloads successfully with title, all informational messages, sidebar, and header visible.",
+  "folder_id": "e36e8c4d",
+  "also_in_master": false,
+  "sprint": "Sign in"
+}

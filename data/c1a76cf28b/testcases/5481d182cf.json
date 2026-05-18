@@ -1,0 +1,21 @@
+{
+  "id": "5481d182cf",
+  "created_at": "2026-05-11T20:53:10.659677",
+  "updated_at": "2026-05-11T20:53:10.659679",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-017",
+  "title": "Verify onboarding completion timestamp is recorded when redirected to Approval Pending screen",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Post Onboarding Redirection",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the system records the timestamp when onboarding is completed and user enters approval pending state.",
+  "preconditions": "School Admin user is completing onboarding; access to backend or admin panel to verify timestamp.",
+  "test_steps": "1. Complete onboarding process\n2. Observe redirection to Approval Pending screen\n3. Check backend/database for recorded onboarding completion timestamp\n4. Verify timestamp matches the completion time",
+  "expected_result": "System records accurate timestamp of onboarding completion when user is redirected to Approval Pending screen.",
+  "folder_id": "70edb744",
+  "also_in_master": false,
+  "sprint": "Super Admin onboarding"
+}

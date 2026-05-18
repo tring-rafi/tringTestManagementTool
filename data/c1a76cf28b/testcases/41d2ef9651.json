@@ -1,0 +1,21 @@
+{
+  "id": "41d2ef9651",
+  "created_at": "2026-05-11T20:52:22.450087",
+  "updated_at": "2026-05-11T20:52:22.450091",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-012",
+  "title": "Verify Approval Pending screen displays correctly on desktop devices",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the Approval Pending screen displays correctly on desktop screen sizes.",
+  "preconditions": "School Admin user is on the Approval Pending screen; testing on desktop viewport.",
+  "test_steps": "1. Navigate to Approval Pending screen on desktop browser\n2. Verify title and all informational messages are visible and properly positioned\n3. Verify sidebar and header are fully visible with all navigation elements\n4. Check layout utilizes desktop screen space appropriately",
+  "expected_result": "Approval Pending screen displays correctly on desktop devices with all content visible, properly spaced, and optimized for large screen size.",
+  "folder_id": "e36e8c4d",
+  "also_in_master": false,
+  "sprint": "Sign in"
+}

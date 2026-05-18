@@ -1,0 +1,21 @@
+{
+  "id": "2df895f2a3",
+  "created_at": "2026-05-11T20:53:10.659498",
+  "updated_at": "2026-05-11T20:53:10.659500",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-011",
+  "title": "Verify Approval Pending screen displays correctly on tablet devices",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the Approval Pending screen is responsive and displays correctly on tablet screen sizes.",
+  "preconditions": "School Admin user is on the Approval Pending screen; testing on tablet device or tablet viewport.",
+  "test_steps": "1. Navigate to Approval Pending screen on tablet device or set browser to tablet viewport\n2. Verify title and all informational messages are visible and readable\n3. Verify sidebar and header adapt appropriately for tablet view\n4. Check layout and spacing are optimized for tablet screen size",
+  "expected_result": "Approval Pending screen displays correctly on tablet devices with all content visible, readable, and properly formatted for the medium screen size.",
+  "folder_id": "70edb744",
+  "also_in_master": false,
+  "sprint": "Super Admin onboarding"
+}

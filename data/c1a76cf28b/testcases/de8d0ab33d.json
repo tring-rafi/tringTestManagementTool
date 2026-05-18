@@ -1,0 +1,21 @@
+{
+  "id": "de8d0ab33d",
+  "created_at": "2026-05-11T20:52:22.450301",
+  "updated_at": "2026-05-11T20:52:22.450305",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-015",
+  "title": "Verify text content is properly aligned and formatted on Approval Pending screen",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that title and informational messages have proper alignment, font size, and formatting.",
+  "preconditions": "School Admin user is on the Approval Pending screen.",
+  "test_steps": "1. Navigate to Approval Pending screen\n2. Verify title text alignment and font styling\n3. Verify all three informational messages are properly aligned\n4. Check line spacing and text readability",
+  "expected_result": "All text elements on Approval Pending screen are properly aligned, formatted with appropriate font sizes, and easy to read.",
+  "folder_id": "e36e8c4d",
+  "also_in_master": false,
+  "sprint": "Sign in"
+}

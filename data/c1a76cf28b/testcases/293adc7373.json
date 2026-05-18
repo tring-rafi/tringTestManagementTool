@@ -1,0 +1,21 @@
+{
+  "id": "293adc7373",
+  "created_at": "2026-05-13T17:18:00.256790",
+  "updated_at": "2026-05-13T17:18:00.256792",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-012",
+  "title": "Verify subtitle text displays exactly as 'View your classes based on your timetable.'",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Subtitle Content",
+  "priority": "High",
+  "category": "Sanity",
+  "test_type": "Positive",
+  "description": "Verifies that the subtitle text displays the exact wording with correct punctuation.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe the subtitle text below the header\n3. Verify the exact text is 'View your classes based on your timetable.' with period at end",
+  "expected_result": "Subtitle displays exactly 'View your classes based on your timetable.' with correct capitalization, spelling, and ending period.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

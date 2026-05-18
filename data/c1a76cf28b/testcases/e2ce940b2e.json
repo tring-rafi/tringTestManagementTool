@@ -1,0 +1,21 @@
+{
+  "id": "e2ce940b2e",
+  "created_at": "2026-05-11T20:53:35.533485",
+  "updated_at": "2026-05-11T20:53:35.533490",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-011",
+  "title": "Verify validation errors prevent form submission and display appropriate messages",
+  "section": "School",
+  "sub_feature": "Error Handling",
+  "priority": "Critical",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "This test verifies that users cannot submit the form when validation errors exist and all required error messages are displayed.",
+  "preconditions": "User is logged in as School Admin. User is on the Communication Details step.",
+  "test_steps": "1. Navigate to Communication Details step\n2. Enter invalid email format 'invalidemail'\n3. Enter invalid website URL 'notaurl'\n4. Enter invalid LinkedIn URL 'notlinkedin'\n5. Leave Phone Number empty\n6. Click Submit button\n7. Observe all error messages displayed",
+  "expected_result": "Form submission is prevented. Error messages displayed: 'Enter valid school email address', 'Enter valid website URL', 'Enter valid LinkedIn profile URL', 'Phone number is required'.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

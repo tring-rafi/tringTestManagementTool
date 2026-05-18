@@ -1,0 +1,21 @@
+{
+  "id": "ac31196068",
+  "created_at": "2026-05-11T20:53:10.659602",
+  "updated_at": "2026-05-11T20:53:10.659603",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-014",
+  "title": "Verify approval pending state persists across user sessions",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Post Onboarding Redirection",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that users who log out and log back in while in approval pending state still see the Approval Pending screen.",
+  "preconditions": "School Admin user has completed onboarding and is in approval pending state.",
+  "test_steps": "1. Complete onboarding and reach Approval Pending screen\n2. Log out of the application\n3. Log back in with the same School Admin credentials\n4. Observe the landing page after login",
+  "expected_result": "User is directed to the Approval Pending screen upon login, maintaining their approval pending state across sessions.",
+  "folder_id": "70edb744",
+  "also_in_master": false,
+  "sprint": "Super Admin onboarding"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fe164ff8b9",
+  "created_at": "2026-05-11T20:53:35.532837",
+  "updated_at": "2026-05-11T20:53:35.532851",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-007",
+  "title": "Verify error message displayed for invalid Digital Address format",
+  "section": "School",
+  "sub_feature": "Error Handling",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "This test verifies that an appropriate error message is displayed when user enters an invalid digital address format.",
+  "preconditions": "User is logged in as School Admin. User is on the Institution Details step.",
+  "test_steps": "1. Navigate to the School Admin Onboarding page\n2. Locate the Digital/Street Address field\n3. Enter 'INVALID123'\n4. Click outside the field or attempt to proceed\n5. Observe the error message displayed",
+  "expected_result": "Error message 'Please enter a valid digital address (e.g. GA-123-4567)' is displayed.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

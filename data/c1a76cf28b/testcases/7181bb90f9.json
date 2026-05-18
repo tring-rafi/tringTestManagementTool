@@ -1,0 +1,21 @@
+{
+  "id": "7181bb90f9",
+  "created_at": "2026-05-13T17:18:00.256991",
+  "updated_at": "2026-05-13T17:18:00.256994",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-017",
+  "title": "Verify Settings menu option remains accessible in approval pending state",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Settings Access",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the Settings menu option behavior during approval pending state (whether accessible or locked).",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Locate the Settings menu item in the sidebar\n3. Click on Settings\n4. Verify whether Settings is accessible or locked like other features",
+  "expected_result": "Settings menu item is visible and behaves according to the feature access control rules (either accessible or locked consistently with other menu items).",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

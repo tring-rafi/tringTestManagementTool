@@ -1,0 +1,21 @@
+{
+  "id": "66069bba6d",
+  "created_at": "2026-05-11T20:53:35.528615",
+  "updated_at": "2026-05-11T20:53:35.528621",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-005",
+  "title": "Verify error message displayed when uploading school logo exceeding 5MB file size",
+  "section": "School",
+  "sub_feature": "Error Handling",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "This test verifies that an appropriate error message is displayed when user attempts to upload a file exceeding 5MB for school logo.",
+  "preconditions": "User is logged in as School Admin. User is on the Institution Details step. A valid image file larger than 5MB is available.",
+  "test_steps": "1. Navigate to the School Admin Onboarding page\n2. Click on the School Logo upload field\n3. Select a JPG file that is larger than 5MB\n4. Attempt to upload the file\n5. Observe the error message displayed",
+  "expected_result": "Error message 'File size should be less than or equal to 5 MB.' is displayed. The file is not uploaded.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

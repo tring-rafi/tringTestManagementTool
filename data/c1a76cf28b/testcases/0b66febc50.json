@@ -1,0 +1,21 @@
+{
+  "id": "0b66febc50",
+  "created_at": "2026-05-13T17:18:00.256830",
+  "updated_at": "2026-05-13T17:18:00.256833",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-013",
+  "title": "Verify main heading displays exactly as 'Approval Pending'",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Main Heading Content",
+  "priority": "Critical",
+  "category": "Smoke",
+  "test_type": "Positive",
+  "description": "Verifies that the main heading displays the exact wording 'Approval Pending' with correct capitalization.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe the main heading in the content area\n3. Verify the exact text is 'Approval Pending' with capital A and P",
+  "expected_result": "Main heading displays exactly 'Approval Pending' with correct capitalization and spelling.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

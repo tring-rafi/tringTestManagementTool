@@ -1,0 +1,21 @@
+{
+  "id": "dbb6ddec5e",
+  "created_at": "2026-05-13T17:18:00.257278",
+  "updated_at": "2026-05-13T17:18:00.257283",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-021",
+  "title": "Verify student with approved status does not see approval pending screen",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Approved Status Handling",
+  "priority": "Critical",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "Verifies that a student with approved status is not shown the approval pending screen and can access full functionality.",
+  "preconditions": "Student has completed onboarding and approval status has been changed to approved by admin.",
+  "test_steps": "1. Log in to a student account with approved status\n2. Observe the My Classes page\n3. Verify the approval pending screen is not displayed\n4. Verify class schedules and other features are accessible",
+  "expected_result": "Student with approved status does not see the approval pending screen and has full access to class schedules and all menu features.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

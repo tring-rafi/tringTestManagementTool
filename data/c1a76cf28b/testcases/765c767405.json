@@ -1,0 +1,22 @@
+{
+  "id": "765c767405",
+  "created_at": "2026-05-11T20:53:35.533832",
+  "updated_at": "2026-05-11T20:53:35.533837",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-015",
+  "title": "Verify validated form data is submitted successfully to backend API",
+  "section": "School",
+  "sub_feature": "Integration",
+  "priority": "Critical",
+  "category": "Integration",
+  "test_type": "Positive",
+  "description": "This test verifies that all validated form data is correctly submitted to the backend API and the API responds successfully.",
+  "preconditions": "User is logged in as School Admin. User is on the onboarding page. Network monitoring tool is available. Backend API is operational.",
+  "test_steps": "1. Open browser developer tools Network tab\n2. Complete Step 1 with valid Institution Details\n3. Click Next to proceed to Step 2\n4. Complete Step 2 with valid Communication Details\n5. Click Submit button\n6. Monitor the API request in Network tab\n7. Verify request payload contains all form data\n8. Verify API response is successful (200/201 status)",
+  "expected_result": "API request is sent with all form fields in the payload. API responds with success status code. All submitted data matches the values entered in the form.",
+  "notes": "Verify payload structure matches API documentation",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

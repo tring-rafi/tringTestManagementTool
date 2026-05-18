@@ -1,0 +1,21 @@
+{
+  "id": "081fd471c7",
+  "created_at": "2026-05-11T20:53:35.527442",
+  "updated_at": "2026-05-11T20:53:35.527505",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-001",
+  "title": "Verify Institution Details step displays all required UI fields and elements",
+  "section": "School",
+  "sub_feature": "UI Availability",
+  "priority": "Critical",
+  "category": "Smoke",
+  "test_type": "Positive",
+  "description": "This test verifies that all required fields and UI elements are displayed on the Institution Details step of the onboarding form.",
+  "preconditions": "User is logged in as School Admin. User is on the School Admin Onboarding page.",
+  "test_steps": "1. Navigate to the School Admin Onboarding page\n2. Verify Step 1 (Institution Details) is displayed\n3. Check for School Logo upload field\n4. Check for School Name text field\n5. Check for School Type dropdown\n6. Check for Education Level checkboxes (KG, Primary, JHS, SHS)\n7. Check for Country field (disabled with default value Ghana)\n8. Check for Region dropdown\n9. Check for District dropdown\n10. Check for Digital/Street Address field\n11. Verify Next button is present",
+  "expected_result": "All Institution Details fields are displayed correctly. Country field shows 'Ghana' and is disabled. Next button is visible but disabled when no fields are filled.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

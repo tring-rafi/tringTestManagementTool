@@ -1,0 +1,11 @@
+{
+  "id": "d484260d3b",
+  "name": "Test Project",
+  "description": "Test Project",
+  "color": "#2563EB",
+  "created_at": "2026-05-13T20:54:28.054417",
+  "owner_id": "164f0708c3ba",
+  "allowed_users": [
+    "164f0708c3ba"
+  ]
+}

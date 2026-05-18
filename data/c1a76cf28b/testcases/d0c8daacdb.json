@@ -1,0 +1,21 @@
+{
+  "id": "d0c8daacdb",
+  "created_at": "2026-05-11T20:53:10.659567",
+  "updated_at": "2026-05-11T20:53:10.659569",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-013",
+  "title": "Verify user can navigate away from Approval Pending screen using sidebar menu",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Sidebar and Header Visibility",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that users can navigate to other sections using the sidebar while on Approval Pending screen.",
+  "preconditions": "School Admin user is on the Approval Pending screen with sidebar visible.",
+  "test_steps": "1. Navigate to Approval Pending screen\n2. Click on different menu items in the sidebar\n3. Verify navigation to the selected pages works correctly",
+  "expected_result": "User can successfully navigate away from Approval Pending screen to other accessible pages using sidebar menu items.",
+  "folder_id": "70edb744",
+  "also_in_master": false,
+  "sprint": "Super Admin onboarding"
+}

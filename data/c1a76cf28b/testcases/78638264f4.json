@@ -1,0 +1,21 @@
+{
+  "id": "78638264f4",
+  "created_at": "2026-05-13T17:18:00.257046",
+  "updated_at": "2026-05-13T17:18:00.257051",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-018",
+  "title": "Verify approval pending screen does not display any class schedule data",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Data Masking",
+  "priority": "Critical",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "Verifies that no class schedule information, timetable data, or class details are visible on the approval pending screen.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe the entire screen content\n3. Verify no class names, times, schedules, or timetable information is displayed\n4. Verify only the approval pending message content is visible",
+  "expected_result": "No class schedule data, timetable information, or any class-related content is displayed; only the approval pending message and related text are visible.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

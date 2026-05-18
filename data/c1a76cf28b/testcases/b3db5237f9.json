@@ -1,0 +1,21 @@
+{
+  "id": "b3db5237f9",
+  "created_at": "2026-05-11T20:53:35.533753",
+  "updated_at": "2026-05-11T20:53:35.533758",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-014",
+  "title": "Verify Alternate Phone Number is optional but validates format when provided",
+  "section": "School",
+  "sub_feature": "Form Validation",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "EdgeCase",
+  "description": "This test verifies that Alternate Phone Number field is optional but follows validation rules when a value is provided.",
+  "preconditions": "User is logged in as School Admin. User is on the Communication Details step.",
+  "test_steps": "1. Navigate to Communication Details step\n2. Fill in all required fields with valid data\n3. Leave Alternate Phone Number field empty\n4. Verify no error is shown for empty alternate phone\n5. Enter '12345678901234567' (17 digits) in Alternate Phone Number\n6. Observe the error message displayed",
+  "expected_result": "No error is displayed when Alternate Phone Number is empty. When invalid format is provided, error message 'Phone number must contain a maximum of 16 digits' is displayed.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

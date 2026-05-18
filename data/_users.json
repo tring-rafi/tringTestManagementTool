@@ -1,0 +1,26 @@
+{
+  "164f0708c3ba": {
+    "id": "164f0708c3ba",
+    "name": "Bharadhwaj Sundarsanan",
+    "username": "bharadh",
+    "password": "8776f108e247ab1e2b323042c049c266407c81fbad41bde1e8dfc1bb66fd267e",
+    "created_at": "2026-04-15T12:38:02.562449",
+    "avatar": "B",
+    "unlocked_projects": [],
+    "role": "admin",
+    "email": "bharadhwaj.s@tringapps.com",
+    "google_id": "106131412075760477466",
+    "anthropic_api_key": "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"
+  },
+  "ade12301d536": {
+    "id": "ade12301d536",
+    "name": "Mohammad Rafi",
+    "username": "mohammed_r",
+    "email": "mohammed.r@tringapps.com",
+    "google_id": "107837569651369900803",
+    "avatar": "M",
+    "role": "member",
+    "created_at": "2026-04-27T17:05:03.350170",
+    "password": ""
+  }
+}

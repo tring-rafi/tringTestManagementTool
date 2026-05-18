@@ -1,0 +1,21 @@
+{
+  "id": "ba549142e5",
+  "created_at": "2026-05-11T20:52:22.449990",
+  "updated_at": "2026-05-11T20:52:22.449992",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-010",
+  "title": "Verify Approval Pending screen displays correctly on mobile devices",
+  "section": "School Admin \u2013 Approval Pending State",
+  "sub_feature": "Approval Pending UI Elements",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the Approval Pending screen is responsive and displays correctly on mobile screen sizes.",
+  "preconditions": "School Admin user is on the Approval Pending screen; testing on mobile device or mobile viewport.",
+  "test_steps": "1. Navigate to Approval Pending screen on mobile device or set browser to mobile viewport\n2. Verify title and all informational messages are visible and readable\n3. Verify sidebar and header adapt appropriately for mobile view\n4. Check that no content is cut off or requires horizontal scrolling",
+  "expected_result": "Approval Pending screen displays correctly on mobile devices with all content visible, readable, and properly formatted for the smaller screen size.",
+  "folder_id": "e36e8c4d",
+  "also_in_master": false,
+  "sprint": "Sign in"
+}

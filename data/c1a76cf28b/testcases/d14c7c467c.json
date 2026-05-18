@@ -1,0 +1,21 @@
+{
+  "id": "d14c7c467c",
+  "created_at": "2026-05-13T17:18:00.256559",
+  "updated_at": "2026-05-13T17:18:00.256561",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-007",
+  "title": "Verify approval pending screen is responsive on different screen sizes",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Responsive Design",
+  "priority": "Medium",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the approval pending screen displays correctly and remains functional across different screen resolutions and devices.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. View the screen on desktop resolution (1920x1080)\n3. Resize browser to tablet resolution (768x1024)\n4. Resize browser to mobile resolution (375x667)\n5. Verify all elements remain visible and properly formatted at each resolution",
+  "expected_result": "Approval pending screen displays correctly across all screen sizes with all elements visible, readable, and properly formatted without any layout breaking or content overflow.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

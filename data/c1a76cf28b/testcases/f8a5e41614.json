@@ -1,0 +1,21 @@
+{
+  "id": "f8a5e41614",
+  "created_at": "2026-05-11T20:53:35.533680",
+  "updated_at": "2026-05-11T20:53:35.533685",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-013",
+  "title": "Verify Region and District dropdowns are required and show error when not selected",
+  "section": "School",
+  "sub_feature": "Error Handling",
+  "priority": "High",
+  "category": "Regression",
+  "test_type": "Negative",
+  "description": "This test verifies that Region and District dropdown fields are required and display appropriate error messages when not selected.",
+  "preconditions": "User is logged in as School Admin. User is on the Institution Details step.",
+  "test_steps": "1. Navigate to the School Admin Onboarding page\n2. Fill in all required fields except Region and District\n3. Leave Region dropdown unselected\n4. Leave District dropdown unselected\n5. Attempt to click Next button\n6. Observe the error messages displayed",
+  "expected_result": "Error messages 'Select a region' and 'Select a district' are displayed. User cannot proceed to Step 2.",
+  "folder_id": "e75dab84",
+  "also_in_master": false,
+  "sprint": "test"
+}

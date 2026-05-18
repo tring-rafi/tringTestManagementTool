@@ -1,0 +1,151 @@
+{
+  "fields": [
+    {
+      "key": "test_case_id",
+      "label": "Test Case ID",
+      "type": "text",
+      "width": 13,
+      "required": true
+    },
+    {
+      "key": "title",
+      "label": "Test Scenario",
+      "type": "text",
+      "width": 40,
+      "required": true
+    },
+    {
+      "key": "section",
+      "label": "Feature",
+      "type": "text",
+      "width": 20,
+      "required": false
+    },
+    {
+      "key": "sub_feature",
+      "label": "Sub Feature",
+      "type": "text",
+      "width": 20,
+      "required": false
+    },
+    {
+      "key": "sprint",
+      "label": "Sprint",
+      "type": "text",
+      "width": 16,
+      "required": false
+    },
+    {
+      "key": "priority",
+      "label": "Priority",
+      "type": "select",
+      "width": 12,
+      "required": true,
+      "options": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low"
+      ]
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "select",
+      "width": 16,
+      "required": false,
+      "options": [
+        "Regression",
+        "Sanity",
+        "Smoke",
+        "Integration",
+        "UAT",
+        "Performance"
+      ]
+    },
+    {
+      "key": "test_type",
+      "label": "Type",
+      "type": "select",
+      "width": 16,
+      "required": false,
+      "options": [
+        "Positive",
+        "Negative",
+        "EdgeCase",
+        "Functional",
+        "Integration"
+      ]
+    },
+    {
+      "key": "description",
+      "label": "Test Case Description",
+      "type": "textarea",
+      "width": 40,
+      "required": false
+    },
+    {
+      "key": "preconditions",
+      "label": "Pre-conditions",
+      "type": "textarea",
+      "width": 30,
+      "required": false
+    },
+    {
+      "key": "test_steps",
+      "label": "Test Steps",
+      "type": "textarea",
+      "width": 50,
+      "required": true
+    },
+    {
+      "key": "expected_result",
+      "label": "Expected Result",
+      "type": "textarea",
+      "width": 45,
+      "required": true
+    },
+    {
+      "key": "actual_result",
+      "label": "Actual Result",
+      "type": "textarea",
+      "width": 35,
+      "required": false
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "select",
+      "width": 14,
+      "required": false,
+      "options": [
+        "Not Executed",
+        "Pass",
+        "Fail",
+        "Blocked",
+        "Skipped"
+      ]
+    },
+    {
+      "key": "device",
+      "label": "Device",
+      "type": "text",
+      "width": 14,
+      "required": false
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "textarea",
+      "width": 28,
+      "required": false
+    },
+    {
+      "key": "assigned_to",
+      "label": "Assigned To",
+      "type": "text",
+      "width": 18,
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "7d1593aa97",
+  "created_at": "2026-05-13T17:18:00.257124",
+  "updated_at": "2026-05-13T17:18:00.257129",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-019",
+  "title": "Verify approval pending screen persists until approval status is changed by admin",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Status Change Handling",
+  "priority": "Critical",
+  "category": "Regression",
+  "test_type": "Positive",
+  "description": "Verifies that the approval pending screen continues to display until admin changes the student's approval status to approved.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Verify approval pending screen is displayed\n3. Admin changes approval status to approved\n4. Student refreshes page or logs in again\n5. Verify student can now access class schedules and other features",
+  "expected_result": "Approval pending screen displays consistently until admin approves the student, after which the student gains full access to class schedules and other features.",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}

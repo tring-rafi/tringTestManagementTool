@@ -1,0 +1,21 @@
+{
+  "id": "5e2c5b5d6f",
+  "created_at": "2026-05-13T17:18:00.255936",
+  "updated_at": "2026-05-13T17:18:00.255951",
+  "status": "Not Executed",
+  "actual_result": "",
+  "test_case_id": "TC-001",
+  "title": "Verify Approval Pending screen displays all required UI elements correctly",
+  "section": "Student \u2013 Approval",
+  "sub_feature": "Approval Pending UI",
+  "priority": "Critical",
+  "category": "Smoke",
+  "test_type": "Positive",
+  "description": "Verifies that all UI elements (header, subtitle, icon, heading, message, additional text, timeline) display correctly on the approval pending screen.",
+  "preconditions": "Student has completed onboarding and submitted for approval.",
+  "test_steps": "1. Log in to the student account with pending approval status\n2. Observe the screen content\n3. Verify header displays 'My Class Schedule'\n4. Verify subtitle displays 'View your classes based on your timetable.'\n5. Verify clock with checkmark icon is visible\n6. Verify heading displays 'Approval Pending'\n7. Verify message displays 'Your school details have been submitted.'\n8. Verify additional text displays 'The admin will review and verify your information.'\n9. Verify timeline displays 'This usually takes 24-48 hours.'",
+  "expected_result": "All UI elements display correctly with exact text as specified: header 'My Class Schedule', subtitle 'View your classes based on your timetable.', clock with checkmark icon, heading 'Approval Pending', message 'Your school details have been submitted.', additional text 'The admin will review and verify your information.', timeline 'This usually takes 24-48 hours.'",
+  "folder_id": "e1f7affb",
+  "also_in_master": false,
+  "sprint": "teacher onboarding"
+}
